@@ -1,4 +1,4 @@
-# What it does
+## What it does
 
 This package adds a variety of inputs such as buttons, drop down menus and text inputs.
 
