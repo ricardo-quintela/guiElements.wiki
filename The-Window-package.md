@@ -1,4 +1,4 @@
-# What it does
+## What it does
 
 The window package provides an easy and fast way to create a pygame window and to check for events.  
 
