@@ -1,8 +1,6 @@
-# guiElements
-
 Welcome to the guiElements for pygame wiki.
 
-## Make pygame apps with custom inputs easier
+**Make pygame apps with custom inputs easier**
 
 This module provides useful inputs for pygame interfaces such as apps or games.  
 
