@@ -49,13 +49,13 @@ To add args to the stored function a anonymous function can be used (lambda)
 
 **Arguments:**  
 
-text (str): the text to show on the button  
-color (tuple): the color of the button  
-pos (tuple): the position of the button  
-event (callable): the function to associate with the button  
-textColor (tuple): the color of the text of the button  
-index (int): the index of the button  
-active (bool): whether the button is clickable or not  
+* `text (str)`: the text to show on the button  
+* `color (tuple)`: the color of the button  
+* `pos (tuple)`: the position of the button  
+* `event (callable)`: the function to associate with the button  
+* `textColor (tuple)`: the color of the text of the button  
+* `index (int)`: the index of the button  
+* `active (bool)`: whether the button is clickable or not  
 
 ### setWidth
 
@@ -69,7 +69,7 @@ Defines a new width for the button box
 
 **Arguments:**  
 
-width (int): the new width of the button
+`width (int)`: the new width of the button
 
 ### setPos
 
@@ -83,63 +83,7 @@ Define the position of the button
 
 **Arguments:**  
 
-pos (tuple): the new position og the button
-
-### activate
-
-**Signature:**  
-
-```activate(self, textColor) -> None```
-
-**Description:**  
-
-Activates the button making it clickable and giving it a new color  
-
-**Arguments:**  
-
-textColor (tuple): the color of the text
-
-### deactivate
-
-**Signature:**  
-
-```deactivate(self, textColor) -> None```
-
-**Description:**  
-
-Deactivates the button  
-
-**Arguments:**  
-
-textColor (tuple): the color of the text
-
-### draw
-
-**Signature:**  
-
-```draw(self, color: tuple) -> None```
-
-**Description:**  
-
-Draws the button in the given color  
-
-**Arguments:**  
-
-color (tuple): the color of the button
-
-### blit
-
-**Signature:**  
-
-```blit(self, canvas:Surface) -> None```
-
-**Description:**  
-
-Draw the button on the given surface  
-
-**Arguments:**  
-
-canvas (Surface): the surface where the button will be drawn
+`pos (tuple)`: the new position og the button
 
 ### getClick
 
@@ -168,7 +112,7 @@ Define the event function to be executed on click
 
 **Arguments:**  
 
-event (callable): the event function  
+`event (callable)`: the event function  
 
 ### setText
 
@@ -182,7 +126,63 @@ Set the text of the button
 
 **Arguments:**  
 
-text (str): the new text to set on the button
+`text (str)`: the new text to set on the button
+
+### activate
+
+**Signature:**  
+
+```activate(self, textColor) -> None```
+
+**Description:**  
+
+Activates the button making it clickable and giving it a new color  
+
+**Arguments:**  
+
+`textColor (tuple)`: the color of the text
+
+### deactivate
+
+**Signature:**  
+
+```deactivate(self, textColor) -> None```
+
+**Description:**  
+
+Deactivates the button  
+
+**Arguments:**  
+
+`textColor (tuple)`: the color of the text
+
+### draw
+
+**Signature:**  
+
+```draw(self, color: tuple) -> None```
+
+**Description:**  
+
+Draws the button in the given color  
+
+**Arguments:**  
+
+`color (tuple)`: the color of the button
+
+### blit
+
+**Signature:**  
+
+```blit(self, canvas:Surface) -> None```
+
+**Description:**  
+
+Draw the button on the given surface  
+
+**Arguments:**  
+
+`canvas (Surface)`: the surface where the button will be drawn
 
 ### hoverColor
 
@@ -206,7 +206,7 @@ Check if the button is being hovered
 
 **Arguments:**  
 
-mousePos (tuple): the position of the mouse
+`mousePos (tuple)`: the position of the mouse
 
 **Returns:**  
 
@@ -226,5 +226,5 @@ Only works if it's active (clickable)
 
 **Arguments:**  
 
-mousePos (tuple): the position of the mouse pointer
-click (bool): the state of the wanted mouse button
+`mousePos (tuple)`: the position of the mouse pointer
+`click (bool)`: the state of the wanted mouse button
