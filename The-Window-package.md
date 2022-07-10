@@ -1,11 +1,13 @@
-# Window package
+# What it does
+
+The window package provides an easy and fast way to create a pygame window and to check for events.  
 
 To create a working window, the user need to create an instance of the ```Window``` class. To controll its events one must instance the ```WindowEvent``` class.  
 The user may then use the ```eventsCheck``` method to check for window events.  
 After all this is set, the window must be updated to keep showing frames. This can be done by using the ```update``` method.  
 Pygame module must be initiated by using the ```init``` method.
 
-Example:  
+## Example of a window creation
 ```
 pygame.init()
 
@@ -37,7 +39,7 @@ pygame.quit()
 In the ```WindowEvent``` class the ```eventsCheck``` method can get the state of some of the most important window events in pygame.  
 By using the ```getEvent``` method, one can get a specific event at a time.  
 
-Available events and their meaning:
+## Available events and their meaning:
 
 Event         | Meaning
 --------------|----------------------------------------------------------
