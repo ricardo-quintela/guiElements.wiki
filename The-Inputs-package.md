@@ -11,13 +11,11 @@ This package adds a variety of inputs such as buttons, drop down menus and text 
 * Label - A place to display text  
 (all these inputs have ways to change their behaviour during code execution)
 
-# Classes
+# The Button class
 
-The inputs package uses different classes that can be instanced to create the input objects.
+A button is a window object that can be clicked with the mouse  
 
-## The Button class
-
-### Attributes
+## Attributes
 
 * text (str): the text to show on the button
 * color (tuple): the color of the button
@@ -31,9 +29,9 @@ The inputs package uses different classes that can be instanced to create the in
 * hitbox (Rect): used to handle collision detection with other elements
 * clicked (bool): whether the button is being clicked or not
 
-### Methods
+## Methods
 
-#### __init__
+### __init__
 
 **Signature:**  
 
