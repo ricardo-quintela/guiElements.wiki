@@ -39,7 +39,7 @@ pygame.quit()
 In the ```WindowEvent``` class the ```eventsCheck``` method can get the state of some of the most important window events in pygame.  
 By using the ```getEvent``` method, one can get a specific event at a time.  
 
-## Available events and their meaning:
+## Available events
 
 Event         | Meaning
 --------------|----------------------------------------------------------
