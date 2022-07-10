@@ -1,8 +1,8 @@
-## What it does
+# What it does
 
 This package adds a variety of inputs such as buttons, drop down menus and text inputs.
 
-## Available inputs
+# Available inputs
 
 * Button - A standart button input that can be associated with a function/method to execute instructions  
 * Drop Down Menu - Right click menu that can contain a list of buttons  
