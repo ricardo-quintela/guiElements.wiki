@@ -327,5 +327,3 @@ size (tuple): the size of the label
   
   
 
-
-## Methods
