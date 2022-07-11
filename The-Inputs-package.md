@@ -259,3 +259,73 @@ A button is a window object that can be clicked with the mouse
 >  
   
   
+# The Label class
+
+A Label is a text display that can be customized
+
+## Attributes
+
+text (str): the text to display
+color (tuple): the color of the text
+fontSize (int): the size of the text
+size (tuple): the size of the label
+
+## Methods
+
+### \_\_init\_\_  
+  
+**Signature:**  
+  
+>```__init__(self, text: str, color: tuple, fontSize: int, bold: bool = False, italic: bool = False) -> None```  
+  
+**Description:**  
+  
+>Constructor of the class Label  
+>  
+  
+**Arguments:**  
+  
+>```text```: the text that will show up on the label  
+>```color```: the color of the text on the label  
+>```fontSize```: the size of the text of the label  
+>```bold```: whether the text is in bold or not  
+>```italic```: whether the text is in italic or not  
+>  
+  
+  
+### setText  
+  
+**Signature:**  
+  
+>```setText(self, text: str, textColor: tuple)```  
+  
+**Description:**  
+  
+>Sets the label text to a new text  
+  
+**Arguments:**  
+  
+>```text```: the new text of the label  
+>  
+  
+  
+### blit  
+  
+**Signature:**  
+  
+>```blit(self, canvas: Surface, pos: tuple)```  
+  
+**Description:**  
+  
+>Draws the label on a given surface  
+  
+**Arguments:**  
+  
+>```canvas```: the surface to draw the label in  
+>```pos```: the position to draw the label in  
+>  
+  
+  
+
+
+## Methods
