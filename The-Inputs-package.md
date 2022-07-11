@@ -497,14 +497,14 @@ A color picker is an iterface with a colorbar that can be clicked, when clicked,
 
 ## Attributes
 
-color (tuple): the color of the background of the color picker
-pos (tuple): the position of the color picker
-size (tuple): the size of the color picker
-surface (Surface): the surface where to draw the color picker on
-hitbox (Rect): the Rect object used to detect collisions on the colorbar
-canvas (Surface): the colorbar where to draw the set of colors
-select (Button): the button to select the color
-selectedColor (tuple): the current selected color
+* color (tuple): the color of the background of the color picker
+* pos (tuple): the position of the color picker
+* size (tuple): the size of the color picker
+* surface (Surface): the surface where to draw the color picker on
+* hitbox (Rect): the Rect object used to detect collisions on the colorbar
+* canvas (Surface): the colorbar where to draw the set of colors
+* select (Button): the button to select the color
+* selectedColor (tuple): the current selected color
 
 ## Methods
 
@@ -627,18 +627,18 @@ A text input is an interface that can show characters being typed by the user. T
 
 ## Attributes
 
-pos (tuple): the position of the text input
-color (tuple): the color of the text input box
-textColor (tuple): the base color of the text
-name (str): the text to start the text input with
-index (int): the identifier of the text input so that multiple can be managed at once
-isActive (bool): whether the text input is visible and detects inputs or is disabled
-text (str): the current text on the text input
-label (Label): the Label object that displays the text
-startLabel (Label): the label with the start text
-startColor (tuple): the color of the start label
-surface (Surface): the surface where to draw the text input on
-size (tuple): the size of the text input
+* pos (tuple): the position of the text input
+* color (tuple): the color of the text input box
+* textColor (tuple): the base color of the text
+* name (str): the text to start the text input with
+* index (int): the identifier of the text input so that multiple can be managed at once
+* isActive (bool): whether the text input is visible and detects inputs or is disabled
+* text (str): the current text on the text input
+* label (Label): the Label object that displays the text
+* startLabel (Label): the label with the start text
+* startColor (tuple): the color of the start label
+* surface (Surface): the surface where to draw the text input on
+* size (tuple): the size of the text input
 
 ## Methods
 
